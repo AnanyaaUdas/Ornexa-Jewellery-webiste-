@@ -18,7 +18,7 @@ public class ValidationUtils {
             return "Invalid format of email.";
         }
 
-        if (phoneNum.length() != 10) { // Changed to != 10 since phone numbers are exactly 10 digits
+        if (phoneNum.length() != 10) { // phone numbers  exactly 10 digits
             return "The length of phone number must be exactly 10 digits.";
         }
 

@@ -87,7 +87,8 @@
 				  <div class="popup-content">
 				    <h2>Message Sent!</h2>
 				    <p>Thank you for contacting Ornexa. We’ll get back to you soon.</p>
-				    <a href="<%=request.getContextPath()%>/ContactUsServlet" class="close-btn">Close</a>					  </div>
+				    <a href="<%=request.getContextPath()%>/ContactUsServlet" class="close-btn">Close</a>	
+				   </div>
 				</div>
                 		
             </div>

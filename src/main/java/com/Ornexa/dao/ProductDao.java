@@ -198,7 +198,7 @@ public class ProductDao {
 		}
 		public List<Product> searchProducts(String query) {
 		    List<Product> products = new ArrayList<>();
-		    // Using LIKE with % allows for partial matches (e.g., "ring" matches "Gold Ring")
+		    // Using LIKE with % allows for partial matches 
 		    String sql = "SELECT * FROM product WHERE product_name LIKE ? OR product_description LIKE ? OR material LIKE ?";
 		    try (Connection conn = DBconfig.getConnection();
 		         PreparedStatement ps = conn.prepareStatement(sql)) {

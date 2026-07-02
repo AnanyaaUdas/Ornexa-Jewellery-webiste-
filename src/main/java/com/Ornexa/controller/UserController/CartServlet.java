@@ -101,7 +101,7 @@ public class CartServlet extends HttpServlet {
 			double price = Double.parseDouble(request.getParameter("priceAtTime"));
 			cartService.updateQuantity(cartItemId, newQty, price);
 
-		// remove item when user clicks x button
+		// remove item when user clicks cross button
 		} else if (action.equals("remove")) {
 			int cartItemId = Integer.parseInt(request.getParameter("cartItemId"));
 			cartService.removeItem(cartItemId);
